@@ -1,0 +1,416 @@
+JOGO DE BARCO E PESCARIA — TABLET
+
+Quero que você crie um pequeno jogo ANALISE A IMAGEM NA PASTA PARA TER NOÇÃO DA REALIDADE QUE EU QUERO, O JOGO É de navegação e pescaria para eu brincar com minha filha de 4 anos.
+
+O dispositivo principal será um **Samsung Galaxy Tab A7 Lite**, usado na horizontal.
+
+Vou anexar uma imagem de referência visual. Ela representa muito bem o que imagino para a visão principal do jogo.
+
+## IDEIA
+
+Na brincadeira real, nosso sofá será o barco.
+
+O tablet ficará na nossa frente e deve funcionar como se fosse a visão que temos de dentro do barco.
+
+Na tela veremos a frente/proa do barco, o mar, o horizonte e o mundo ao redor.
+
+Quero que a experiência dê realmente a sensação de:
+
+**“Estamos dentro de um barco navegando no mar.”**
+
+O jogo deve ser simples de jogar, fácil para uma criança pequena entender, navegável e, acima de tudo, **muito bonito e imersivo**.
+
+---
+
+# VISUAL
+
+A imagem anexada é a principal referência estética.
+
+Quero algo próximo daquela sensação:
+
+* visão em primeira pessoa;
+* pequena embarcação de madeira;
+* parte da proa visível;
+* timão;
+* oceano bonito e convincente;
+* ondas em movimento;
+* reflexos na água;
+* céu bonito;
+* horizonte;
+* pequenas ilhas, pedras ou costa à distância;
+* sensação de profundidade;
+* iluminação natural;
+* sensação de estar realmente no mar.
+
+Não quero visual infantil/cartoon.
+
+Pode ser amigável para criança, mas o **ambiente deve tender ao realismo**.
+
+O mar é provavelmente o elemento visual mais importante de todo o projeto.
+
+Quero abrir no tablet e pensar:
+
+**“Nossa, ficou bonito.”**
+
+---
+
+# LIBERDADE TÉCNICA
+
+Escolha você a melhor forma de implementar.
+
+Pode usar Three.js, Babylon.js, shaders, modelos 3D, física, animações, técnicas de água, céu dinâmico ou qualquer outra solução que considere adequada.
+
+Não quero limitar antecipadamente a tecnologia ou técnicas utilizadas.
+
+Se uma simulação física mais realista melhorar bastante a experiência e ainda funcionar bem no tablet, pode usar.
+
+Se uma solução visual mais simples produzir praticamente o mesmo resultado com desempenho melhor, pode usar essa.
+
+O importante é o **resultado final**, não uma tecnologia específica.
+
+Apenas tenha sempre em mente que o jogo precisa rodar bem no Galaxy Tab A7 Lite.
+
+Busque o melhor equilíbrio possível entre:
+
+**beleza + realismo + fluidez.**
+
+---
+
+# NAVEGAÇÃO
+
+O barco precisa realmente navegar pelo cenário.
+
+Não quero somente uma animação de água passando.
+
+Quero conseguir:
+
+* andar para frente;
+* virar para esquerda;
+* virar para direita;
+* explorar o pequeno ambiente;
+* chegar até lugares diferentes.
+
+O mundo não precisa ser enorme.
+
+Prefiro um ambiente relativamente pequeno, bonito e bem feito, que passe a sensação de ser maior do que realmente é.
+
+Pode usar ilhas, horizonte, névoa atmosférica, costa distante ou outras técnicas para dar essa sensação.
+
+---
+
+# CONTROLE PELO TABLET
+
+Quero experimentar dirigir usando o movimento do próprio tablet.
+
+A ideia principal é:
+
+**inclinar/virar o tablet para esquerda → barco vira para esquerda**
+
+**inclinar/virar o tablet para direita → barco vira para direita**
+
+Faça o movimento agradável, suave e fácil para uma criança.
+
+Evite que pequenos tremores façam o barco mudar de direção demais.
+
+Pode existir uma calibração inicial para definir a posição confortável do tablet.
+
+Caso o sensor não funcione em determinado navegador ou dispositivo, crie também algum controle touch simples como alternativa.
+
+---
+
+# TIMÃO
+
+O timão que aparece no barco deve acompanhar a direção.
+
+Ao virar para esquerda, ele gira para esquerda.
+
+Ao virar para direita, gira para direita.
+
+Isso é principalmente visual e ajuda muito na fantasia de que ela está realmente pilotando.
+
+---
+
+# MOTOR / IGNIÇÃO
+
+No canto superior direito quero um pequeno botão de ignição, semelhante ao que aparece na imagem de referência.
+
+Ao começar:
+
+**o motor está desligado.**
+
+Quando ela tocar no botão:
+
+* som de ignição;
+* motor dando partida;
+* motor começa a funcionar;
+* barco começa a navegar.
+
+Depois disso pode permanecer um som suave de motor enquanto navegamos.
+
+Se tocar novamente, o motor pode desligar e o barco desacelerar.
+
+Quero que ligar o barco seja parte da brincadeira.
+
+---
+
+# MOVIMENTO DO BARCO
+
+Mesmo parado, quero que o barco tenha uma pequena sensação de estar flutuando.
+
+Pode existir:
+
+* balanço muito suave;
+* pequenas subidas e descidas;
+* reação às ondas;
+* alguma inclinação durante curvas.
+
+Se você conseguir implementar física de barco/água de maneira convincente e leve, ótimo.
+
+Pode experimentar.
+
+O objetivo é fazer a navegação parecer viva e não simplesmente uma câmera deslizando sobre uma superfície.
+
+---
+
+# ÂNCORA
+
+Na lateral direita inferior, quero uma pequena **âncora presa por uma corda**, integrada visualmente ao barco como na imagem de referência.
+
+Ela também funciona como botão.
+
+Ao tocar:
+
+* a âncora é jogada;
+* deve existir uma pequena animação;
+* som de corda, metal ou corrente;
+* o barco reduz a velocidade;
+* finalmente fica parado ou praticamente parado.
+
+Ao tocar novamente:
+
+* a âncora sobe;
+* o barco pode continuar navegando.
+
+Quero que pareça que realmente jogamos a âncora, e não apenas apertamos um botão comum da interface.
+
+---
+
+# PESCARIA
+
+Aqui está uma parte importante da ideia:
+
+**não quero fazer a pescaria principal dentro do tablet.**
+
+Eu já tenho em casa aqueles peixinhos de pescaria de festa junina e uma vara.
+
+Vamos espalhar esses peixinhos perto do sofá.
+
+O jogo serve para transformar a brincadeira em uma aventura.
+
+No mar devem existir alguns **lugares de pesca**.
+
+Por exemplo, podemos navegar e encontrar:
+
+* uma boia;
+* algumas gaivotas;
+* peixes pulando;
+* um pequeno cardume;
+* alguma indicação natural de que existem peixes naquela área.
+
+Quando chegarmos perto:
+
+**ACHAMOS UM LUGAR DE PESCA! 🐟**
+
+Depois:
+
+**JOGUE A ÂNCORA! ⚓**
+
+Quando ela jogar a âncora:
+
+**HORA DE PESCAR! 🎣**
+
+Nesse momento paramos de mexer no tablet e usamos a vara e os peixinhos reais.
+
+Depois podemos voltar ao tablet, levantar a âncora e procurar outro ponto.
+
+Essa mistura entre o jogo e a brincadeira física é o principal diferencial da experiência.
+
+---
+
+# MUNDO
+
+Para a primeira versão pode haver aproximadamente 3 locais de pesca.
+
+Entre eles podemos encontrar pequenas coisas interessantes, por exemplo:
+
+* ilhas;
+* pedras;
+* gaivotas;
+* boias;
+* peixes pulando;
+* farol distante;
+* eventualmente um golfinho;
+* outra pequena embarcação distante.
+
+Não precisa colocar tudo se prejudicar o resultado.
+
+Prefiro poucos elementos bem feitos do que muitos elementos ruins.
+
+---
+
+# INTERFACE
+
+Quero o mínimo possível de interface cobrindo a tela.
+
+A maior parte deve ser oceano e cenário.
+
+Podemos ter:
+
+**canto superior esquerdo**
+PONTOS: 0
+
+**canto superior direito**
+
+* ignição;
+* pausa.
+
+**parte inferior direita**
+
+* âncora integrada ao barco.
+
+Os elementos devem ser grandes o suficiente para uma criança tocar facilmente.
+
+Não quero aparência de dashboard ou simulador complicado.
+
+---
+
+# PONTOS
+
+Cada lugar de pesca encontrado pode valer 1 ponto.
+
+Depois de completar os três:
+
+**PONTOS: 3**
+
+e mostrar alguma comemoração simples como:
+
+**GRANDE PESCADORA! 🌟**
+
+Depois disso podemos continuar navegando livremente.
+
+---
+
+# SOM
+
+O som deve ajudar bastante na imersão.
+
+Gostaria de ouvir coisas como:
+
+* água;
+* ondas batendo no barco;
+* motor;
+* ignição;
+* âncora;
+* gaivotas ocasionalmente;
+* som especial ao encontrar um local de pesca.
+
+Não precisa exagerar.
+
+Quero uma atmosfera agradável.
+
+---
+
+# DESEMPENHO
+
+O jogo será usado principalmente no **Galaxy Tab A7 Lite**, então teste e desenvolva pensando nesse hardware.
+
+Quero que seja bonito, mas também gostoso de jogar.
+
+Se algum efeito estiver tornando tudo lento, procure outra maneira de conseguir aparência semelhante.
+
+Você tem liberdade para adaptar:
+
+* qualidade da água;
+* resolução;
+* modelos;
+* sombras;
+* efeitos;
+* distância de renderização;
+* física;
+* quantidade de objetos;
+* shaders;
+
+conforme for necessário.
+
+Não quero retirar automaticamente recursos interessantes apenas porque podem ser pesados.
+
+**Teste primeiro.**
+
+Se funcionar bem no tablet, mantenha.
+
+Se não funcionar, simplifique de forma inteligente tentando preservar o visual.
+
+---
+
+# PRIMEIRA VERSÃO
+
+Não tente transformar isso inicialmente em um jogo enorme.
+
+Primeiro quero uma versão pequena e realmente boa contendo:
+
+* cenário navegável;
+* oceano bonito;
+* céu;
+* barco em primeira pessoa;
+* timão;
+* movimento do barco;
+* controle inclinando o tablet;
+* motor e ignição;
+* som;
+* âncora;
+* pelo menos 1 ponto de pesca;
+* interface mínima.
+
+Faça essa experiência ficar **bonita, navegável, divertida e funcionando de verdade**.
+
+Depois podemos expandir.
+
+---
+
+# MAIS IMPORTANTE
+
+Não trate a imagem anexada apenas como uma imagem para colocar no fundo.
+
+Ela é uma **referência visual**.
+
+Quero que a experiência seja realmente construída e navegável.
+
+O objetivo é sentarmos no sofá e sentirmos:
+
+**o sofá virou nosso barco.**
+
+Minha filha liga o motor.
+
+Inclina o tablet.
+
+O barco começa a navegar.
+
+As ondas passam.
+
+O barco balança.
+
+Encontramos um lugar de pesca.
+
+Ela joga a âncora.
+
+O barco para.
+
+Aparece:
+
+**HORA DE PESCAR! 🎣**
+
+Então pegamos nossa vara real e começamos a pescaria na sala.
+
+Esse é o coração do projeto.
+
+Comece construindo o projeto e, enquanto desenvolve, tome as decisões técnicas que considerar melhores para deixar essa experiência **o mais bonita, convincente, fluida e divertida possível no tablet**.

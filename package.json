@@ -1,0 +1,23 @@
+{
+  "name": "mar-pesca-lavine-jogo",
+  "version": "2.0.0",
+  "description": "Aventura de barco e pescaria 3D da Lavine, otimizada para tablet",
+  "main": "index.html",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node tests/navigation.test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "three": "^0.185.1"
+  },
+  "devDependencies": {
+    "puppeteer": "^25.5.0",
+    "vite": "^8.2.1"
+  }
+}
