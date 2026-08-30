@@ -12,8 +12,8 @@
   <link rel="icon" href="./icons/barquinho.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="./icons/barquinho-192.png" />
   <title>Aventura de Pesca da Lavine</title>
-  <script type="module" crossorigin src="./assets/index-Bbo9r-lX.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DRV5b5m2.css">
+  <script type="module" crossorigin src="./assets/index-Bc5kpcHs.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Cp2fb9iw.css">
 </head>
 <body>
   <!-- 3D Canvas -->
@@ -83,6 +83,10 @@
         </svg>
         <span class="btn-label">CENTRAR</span>
       </button>
+      <button id="btn-settings" class="recenter-btn" title="Ajustes para a família" aria-label="Abrir ajustes" aria-haspopup="dialog">
+        <span class="settings-gear" aria-hidden="true">⚙</span>
+        <span class="btn-label">AJUSTES</span>
+      </button>
     </div>
 
     <!-- Steering Touch Fallback Controls -->
@@ -132,6 +136,29 @@
       <strong>VIRE O TABLET DE LADO</strong>
       <span>O barquinho navega melhor deitado.</span>
     </div>
+    <dialog id="settings-dialog" aria-labelledby="settings-title">
+      <form method="dialog" class="settings-card">
+        <h2 id="settings-title">Ajustes para brincar</h2>
+        <p class="settings-intro">O barco fica parado enquanto você ajusta.</p>
+        <label class="sensitivity-label" for="steering-sensitivity">
+          Sensibilidade da inclinação <output id="sensitivity-value" for="steering-sensitivity">40%</output>
+        </label>
+        <div class="sensitivity-controls">
+          <button type="button" id="btn-less-sensitive" aria-label="Diminuir sensibilidade">−</button>
+          <input id="steering-sensitivity" type="range" min="20" max="100" step="5" value="40" />
+          <button type="button" id="btn-more-sensitive" aria-label="Aumentar sensibilidade">+</button>
+        </div>
+        <div class="sensitivity-scale"><span>Mais suave</span><span>Mais ágil</span></div>
+        <p class="settings-help">Mais suave: o barco faz curvas menores, mesmo mexendo bastante o tablet.</p>
+        <button type="button" id="btn-gentle-preset" class="settings-secondary">Usar modo suave da Lavine · 40%</button>
+        <label class="wake-lock-label"><input id="keep-screen-awake" type="checkbox" checked /> Manter a tela acesa durante o jogo</label>
+        <p id="wake-lock-status" class="settings-help" role="status">A tela ficará acesa ao começar a viagem.</p>
+        <p class="settings-calibration">Para dirigir: segure deitado e reto, toque em <b>CENTRAR</b> e incline como um volante.</p>
+        <p id="settings-save-status" class="settings-save-status" role="status">Os ajustes ficam salvos neste tablet.</p>
+        <button id="btn-close-settings" class="pulse-btn" value="close">VOLTAR AO JOGO</button>
+        <small class="game-version">Versão 2.1 · direção suave</small>
+      </form>
+    </dialog>
   </div>
 
 </body>
